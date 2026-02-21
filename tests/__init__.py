@@ -1,1 +1,0 @@
-# UI-тесты Stellar Burgers
